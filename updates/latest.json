@@ -1,7 +1,8 @@
 {
-    "versionCode":  11,
-    "versionName":  "1.4.0",
-    "url":  "https://github.com/Mosca0808/nextplay-updates/releases/download/v1.4.0/nextplay-11.apk",
-    "notes":  "Nuova interfaccia con navigazione più fluida, icona rossa, ricerca e schede TV migliorate. Il player attiva automaticamente il miglioramento video con IA sui dispositivi e sui flussi compatibili.",
+    "versionCode":  12,
+    "versionName":  "1.4.1",
+    "url":  "https://github.com/Mosca0808/nextplay-updates/releases/download/v1.4.1/nextplay-12.apk",
+    "sha256":  "2e3b114931928ae3318adbc26f4841007ae8440ff8f0ee91e7bfc362cca86680",
+    "notes":  "Download dei film con pausa, ripresa e gestione offline. Nuove impostazioni nel profilo, consigli personalizzati in home e notifiche sul tuo avatar. Aggiornamenti automatici su rete non a consumo con conferma di Android.",
     "mandatory":  false
 }
