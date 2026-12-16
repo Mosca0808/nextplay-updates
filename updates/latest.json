@@ -1,8 +1,8 @@
 {
-    "versionCode":  12,
-    "versionName":  "1.4.1",
-    "url":  "https://github.com/Mosca0808/nextplay-updates/releases/download/v1.4.1/nextplay-12.apk",
-    "sha256":  "2e3b114931928ae3318adbc26f4841007ae8440ff8f0ee91e7bfc362cca86680",
-    "notes":  "Download dei film con pausa, ripresa e gestione offline. Nuove impostazioni nel profilo, consigli personalizzati in home e notifiche sul tuo avatar. Aggiornamenti automatici su rete non a consumo con conferma di Android.",
+    "versionCode":  13,
+    "versionName":  "1.4.2",
+    "url":  "https://github.com/Mosca0808/nextplay-updates/releases/download/v1.4.2/nextplay-13.apk",
+    "sha256":  "898faba8edb74c3b5c0de0f3536fe30d3eacf9fe82a9698234dd5c54f9bf779e",
+    "notes":  "Foto profilo di nuovo circolare. Un punto esclamativo rosso accanto a Notifiche segnala i messaggi da leggere.",
     "mandatory":  false
 }
