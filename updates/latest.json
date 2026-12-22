@@ -1,8 +1,8 @@
 {
-    "versionCode":  13,
-    "versionName":  "1.4.2",
-    "url":  "https://github.com/Mosca0808/nextplay-updates/releases/download/v1.4.2/nextplay-13.apk",
-    "sha256":  "898faba8edb74c3b5c0de0f3536fe30d3eacf9fe82a9698234dd5c54f9bf779e",
-    "notes":  "Foto profilo di nuovo circolare. Un punto esclamativo rosso accanto a Notifiche segnala i messaggi da leggere.",
-    "mandatory":  false
+  "versionCode": 15,
+  "versionName": "1.4.4",
+  "url": "https://github.com/Mosca0808/nextplay-updates/releases/download/v1.4.4/nextplay-15.apk",
+  "sha256": "9ef89cdda88f4e2876e2b17738442f35bbfb64dedd5c34dc7025b1f0815fb2a0",
+  "notes": "L'avvio, il catalogo e il player singolo usano le risorse dell'app e la connessione del dispositivo. Per alcuni account può essere necessario verificare di nuovo l’email. Watch Party e alcuni download precedenti richiedono ancora il sito. Aggiornamento facoltativo.",
+  "mandatory": false
 }
